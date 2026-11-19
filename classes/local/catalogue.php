@@ -38,7 +38,7 @@ final class catalogue {
             'currencies' => ['DZD'],
             'methods' => ['EDAHABIA', 'CIB'],
             'repo' => 'devlms/moodle-paygw_chargily',
-            'guide' => 'https://devlms.com/guides/chargily-moodle/',
+            'guide' => 'https://devlms.com/payment-gateways/chargily-moodle/',
         ],
         'polar' => [
             'region' => 'international',
@@ -46,7 +46,7 @@ final class catalogue {
             'currencies' => ['USD', 'EUR', 'GBP'],
             'methods' => ['Cards', 'Apple Pay', 'Google Pay'],
             'repo' => 'devlms/moodle-paygw_polar',
-            'guide' => 'https://devlms.com/guides/polar-moodle/',
+            'guide' => 'https://devlms.com/payment-gateways/polar-moodle/',
         ],
         'sofizpay' => [
             'region' => 'local',
@@ -54,7 +54,7 @@ final class catalogue {
             'currencies' => ['DZD'],
             'methods' => ['CIB', 'EDAHABIA'],
             'repo' => 'devlms/moodle-paygw_sofizpay',
-            'guide' => 'https://devlms.com/guides/sofizpay-moodle/',
+            'guide' => 'https://devlms.com/payment-gateways/sofizpay-moodle/',
         ],
         'whop' => [
             'region' => 'international',
@@ -62,7 +62,7 @@ final class catalogue {
             'currencies' => ['USD', 'EUR', 'GBP'],
             'methods' => ['Cards', 'Apple Pay', 'Google Pay', 'PayPal'],
             'repo' => 'devlms/moodle-paygw_whop',
-            'guide' => 'https://devlms.com/guides/whop-moodle/',
+            'guide' => 'https://devlms.com/payment-gateways/whop-moodle/',
         ],
     ];
 
