@@ -30,7 +30,7 @@ final class catalogue {
     /** @var array[]|null For tests: entries instead of the built-in ones. */
     public static ?array $override = null;
 
-    /** @var array[] gateway name => entry */
+    /** @var array[] gateway name => entry; title only when the name with a capital is not what people call it */
     private const ENTRIES = [
         'chargily' => [
             'region' => 'local',
@@ -39,6 +39,23 @@ final class catalogue {
             'methods' => ['EDAHABIA', 'CIB'],
             'repo' => 'devlms/moodle-paygw_chargily',
             'guide' => 'https://devlms.com/payment-gateways/chargily-moodle/',
+        ],
+        'moyasar' => [
+            'region' => 'local',
+            'countries' => ['SA'],
+            'currencies' => ['SAR'],
+            'methods' => ['mada', 'Cards', 'Apple Pay', 'STC Pay'],
+            'repo' => 'devlms/moodle-paygw_moyasar',
+            'guide' => 'https://devlms.com/payment-gateways/moyasar-moodle/',
+        ],
+        'mpago' => [
+            'title' => 'Mercado Pago',
+            'region' => 'local',
+            'countries' => ['AR', 'BR', 'CL', 'CO', 'MX', 'PE', 'UY'],
+            'currencies' => ['ARS', 'BRL', 'CLP', 'COP', 'MXN', 'PEN', 'UYU'],
+            'methods' => ['Cards', 'Mercado Pago'],
+            'repo' => 'devlms/moodle-paygw_mpago',
+            'guide' => 'https://devlms.com/payment-gateways/mercado-pago-moodle/',
         ],
         'polar' => [
             'region' => 'international',
