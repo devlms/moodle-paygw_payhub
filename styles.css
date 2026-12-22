@@ -13,7 +13,7 @@
 
 .paygw-payhub-group-label {
     margin-bottom: .5rem;
-    color: #5b6269;
+    color: var(--bs-secondary-color, #5b6269);
     font-size: .95rem;
     font-weight: 600;
 }
@@ -24,7 +24,7 @@
     gap: .25rem 1.25rem;
     align-items: center;
     padding: 1rem 0;
-    border-top: 1px solid #dee2e6;
+    border-top: 1px solid var(--bs-border-color, #dee2e6);
 }
 
 .paygw-payhub-price {
@@ -37,7 +37,7 @@
 
 .paygw-payhub-provider {
     margin: 0;
-    color: #5b6269;
+    color: var(--bs-secondary-color, #5b6269);
     font-size: .875rem;
 }
 
@@ -60,7 +60,7 @@
     align-items: center;
     justify-content: space-between;
     padding: .9rem 0;
-    border-top: 1px solid #dee2e6;
+    border-top: 1px solid var(--bs-border-color, #dee2e6);
 }
 
 .paygw-payhub-item p {
@@ -74,11 +74,11 @@
 .paygw-payhub-item-meta,
 .paygw-payhub-item-links,
 .paygw-payhub-manual {
-    color: #5b6269;
+    color: var(--bs-secondary-color, #5b6269);
     font-size: .875rem;
 }
 
 .paygw-payhub-state.is-on {
-    color: #357a32;
+    color: var(--bs-success, #357a32);
     font-weight: 600;
 }

@@ -28,6 +28,15 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once(__DIR__ . '/fixtures/fake_provider.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\hub::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\registry::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\gateway::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\local\pricing::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\local\installer::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\local\catalogue::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\local\releases::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\local\signature::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_payhub\event\payment_completed::class)]
 /**
  * The hub: options and prices, starting a payment, completing it, installing gateways.
  *
