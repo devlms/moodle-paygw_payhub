@@ -4,7 +4,7 @@
 }
 
 .paygw-payhub-what {
-    color: #495057;
+    color: var(--bs-body-color, #495057);
 }
 
 .paygw-payhub-group {
@@ -20,7 +20,7 @@
 
 .paygw-payhub-option {
     display: grid;
-    grid-template-columns: minmax(8rem, auto) 1fr;
+    grid-template-columns: 10.5rem 1fr;
     gap: .25rem 1.25rem;
     align-items: center;
     padding: 1rem 0;
@@ -79,6 +79,6 @@
 }
 
 .paygw-payhub-state.is-on {
-    color: var(--bs-success, #357a32);
+    color: var(--bs-success-text-emphasis, #357a32);
     font-weight: 600;
 }

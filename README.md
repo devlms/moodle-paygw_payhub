@@ -18,6 +18,8 @@ Gateways are separate plugins. Install the ones you need on their own, or activa
 | English, French and Arabic | Done |
 | Supported gateways | [Chargily Pay](https://github.com/devlms/moodle-paygw_chargily), [Mercado Pago](https://github.com/devlms/moodle-paygw_mpago), [Moyasar](https://github.com/devlms/moodle-paygw_moyasar), [Polar](https://github.com/devlms/moodle-paygw_polar), [SofizPay](https://github.com/devlms/moodle-paygw_sofizpay), [Whop](https://github.com/devlms/moodle-paygw_whop); more are added as they are released |
 
+![The payer sees a local price and an international price, each with its own ways to pay.](docs/screenshots/checkout.png)
+
 ## Two ways to install
 
 - **One gateway**: install a gateway plugin such as [Chargily Pay](https://github.com/devlms/moodle-paygw_chargily) on its own. It works without the hub.
